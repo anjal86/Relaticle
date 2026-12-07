@@ -3,7 +3,7 @@
 ###########################################
 # Stage 1: Composer dependencies
 ###########################################
-FROM composer:2@sha256:d0c32820c62cc860fddd22adceed4eeda7698b093a7a88d503414172ce400626 AS composer
+FROM composer:2@sha256:5b2137f112f939a92788ceb5e55f54859d9dbf467a44037cf7760bdda949f365 AS composer
 
 WORKDIR /app
 
